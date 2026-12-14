@@ -3,11 +3,11 @@
 
 Email Me 👉 ✉️ **khanmohammadumar8c@gmail.com** For Collaboration/Project or Anything Else. 😊
 
-- 🔭 **I’m currently working on:** Enter your project info here
-- 🌱 **I’m currently pursuing:** Bachelors of Technology - CSE
-- 👯 **I’m looking to collaborate on:** Enter your project name and info
-- 🤔 **I’m looking for help with:** Your project here
-- 💬 **Ask me about:** Collaboration, Tech Support
+- 🔭 **I’m currently working on:** 
+- 🌱 **I’m currently pursuing:** Bachelor of Technology - CSE
+- 👯 **I’m looking to collaborate on:**
+- 🤔 **I’m looking for help with:**
+- 💬 **Ask me about:** Collaboration
 - 📫 **How to reach me:** khanmohammadumar8c@gmail.com
 - 😄 **Pronouns:** He/Him
 - ⚡ **Fun fact:** I Love Tech and Tech Loves Me
@@ -39,10 +39,9 @@ Email Me 👉 ✉️ **khanmohammadumar8c@gmail.com** For Collaboration/Project 
 ### 🔝 Top Contributed Repo
 ![](https://github-contributor-stats.vercel.app/api?username=itsnot-umar&limit=5&theme=dark&combine_all_yearly_contributions=true)
 
----
 
   ## 💰 You can help me by Donating
   [![BuyMeACoffee](https://img.shields.io/badge/Buy%20Me%20a%20Coffee-ffdd00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://buymeacoffee.com/itsnot_umar) 
 
   
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+
