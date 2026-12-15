@@ -50,7 +50,7 @@
 
 ### 🐍 Contribution Snake
 <div align="center">
-  <img src="https://profile-readme-generator.com/assets/snake.svg" alt="Snake animation" />
+  <img src="https://raw.githubusercontent.com/itsnot-umar/itsnot-umar/output/github-contribution-grid-snake-dark.svg" alt="Snake animation" />
 </div>
 
 ---
